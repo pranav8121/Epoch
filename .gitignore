@@ -2,3 +2,8 @@ __pycache__/
 *.pyc
 .DS_Store
 *.bak
+references/infosec.md
+references/kubesense.md
+references/stage-db.md
+references/vapt-evidence.md
+scripts/vapt_record.sh
