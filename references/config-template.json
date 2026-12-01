@@ -1,0 +1,67 @@
+{
+  "workspace_root": "/Users/you/Work",
+  "repo_discovery": {
+    "enabled": true,
+    "max_depth": 3,
+    "exclude": [
+      "node_modules",
+      "vendor",
+      "archive",
+      ".venv",
+      "tmp"
+    ]
+  },
+  "repos": [],
+  "branches": {
+    "prod": "prod-eks",
+    "stage": "stage-eks"
+  },
+  "jira": {
+    "base_url": "https://your-company.atlassian.net",
+    "project_keys": [
+      "OPS",
+      "LOS",
+      "TSM"
+    ],
+    "plan_statuses": [
+      "REFINEMENT",
+      "READY FOR DEVELOPMENT",
+      "Open"
+    ],
+    "post_planning_statuses": [
+      "DEV IN PROGRESS",
+      "READY TO QA",
+      "QA IN PROGRESS",
+      "READY FOR PRODUCTION DEPLOYMENT",
+      "Done",
+      "Closed"
+    ]
+  },
+  "github": {
+    "org": "your-org"
+  },
+  "notifications": {
+    "google_chat_webhook_env": "GCHAT_WEBHOOK_URL"
+  },
+  "deployment": {
+    "drive_folder_id": "",
+    "default_reviewers": [
+      "Nikhil KS <nikhil.ks@flexiloans.com>",
+      "Harish Kumar Gupta <harishkumar.gupta@flexiloans.com>"
+    ],
+    "default_qa": "",
+    "default_designer": "NA",
+    "service_owners": {
+      "los-backend": "Nikhil",
+      "application-layer-monorepo": "Nikhil",
+      "LOS_V2": "",
+      "LOS_FRONT": "",
+      "DocumentService": ""
+    }
+  },
+  "tracker": {
+    "sheet_url": "",
+    "tab": "Epoch",
+    "service_account": "~/.epoch/gsheets-sa.json"
+  }
+}
